@@ -1,0 +1,97 @@
+{
+  "source_file": "USB_C_Edge_14P_USB2_LinePulus(2).kicad_mod",
+  "source_sha256": "61095a4050ed234bc6dc11c746be14efa4da360b9fb55e7b5ae8709ba52d6a1e",
+  "footprint": "USB_C_Edge_14P_USB2_LinePulus",
+  "output_sha256": "44f857aabcc28e0978db0c61d264bd00b25e8dfb1dbbd1bbd35a84f863438c33",
+  "pin_count": 14,
+  "contact_pads": 14,
+  "net_assigned_custom_pads": 14,
+  "plated_interlayer_links": 6,
+  "unassigned_copper_graphics": 0,
+  "via_pad_diameter_mm": 0.7,
+  "via_hole_mm": 0.3,
+  "vias": [
+    {
+      "front": "A1GND",
+      "back": "B12GND",
+      "net": "GND",
+      "xy_mm": [
+        2.5,
+        -2.75
+      ]
+    },
+    {
+      "front": "A4VBUS",
+      "back": "B9VBUS",
+      "net": "VBUS",
+      "xy_mm": [
+        1.3,
+        -1.82
+      ]
+    },
+    {
+      "front": "A9VBUS",
+      "back": "B4VBUS",
+      "net": "VBUS",
+      "xy_mm": [
+        1.4,
+        2.075
+      ]
+    },
+    {
+      "front": "A12GND",
+      "back": "B1GND",
+      "net": "GND",
+      "xy_mm": [
+        2.5,
+        2.75
+      ]
+    },
+    {
+      "front": "A7D-",
+      "back": "B7D-",
+      "net": "USB_DM",
+      "xy_mm": [
+        0,
+        0.25
+      ]
+    },
+    {
+      "front": "A6D+",
+      "back": "B6D+",
+      "net": "USB_DP",
+      "xy_mm": [
+        2.15,
+        -0.45
+      ]
+    }
+  ],
+  "clearance": {
+    "F.Cu": {
+      "minimum_different_net_copper_mm": 0.2182,
+      "pair": [
+        "A9VBUS",
+        "A12GND"
+      ],
+      "minimum_other_net_hole_clearance_mm": 0.4182
+    },
+    "B.Cu": {
+      "minimum_different_net_copper_mm": 0.216381,
+      "pair": [
+        "B5CC2",
+        "B6D+"
+      ],
+      "minimum_other_net_hole_clearance_mm": 0.425
+    }
+  },
+  "data_pair_join_centerline_mm_including_0p8mm_barrel": {
+    "USB_DM": 5.777,
+    "USB_DP": 10.61
+  },
+  "geometry_only": true,
+  "kicad_load": "NOT_RUN",
+  "ERC": "NOT_RUN",
+  "DRC": "NOT_RUN",
+  "board_edge_and_mating": "NOT_VERIFIED",
+  "note": "All four VBUS and all four GND must still be joined on main PCB. CC1/CC2 independent. Original contact geometry/edge cutouts/latch keepouts preserved. Data pair joining length exceeds USB-IF recommendation; USB full-speed function and compliance not established."
+}
